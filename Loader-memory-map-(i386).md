@@ -64,10 +64,11 @@ nearest tenth.
 
 ### Notes
  * The stack starts at 0x4000 and grows downward. This stack is used by all stages of the loader
- * Stage 0a binary is exactly 512 bytes
- * Stage 0b binary is limited to 32,768 bytes or 40 sectors
- * Stage 1 binary is limited to 65,536 bytes, or 80 sectors
- * The sum of the stage 1 and stage 0b binaries must be <= 65,536 bytes
+ * The Stage 0a binary is exactly 512 bytes
+ * The Stage 0b binary is limited to 32,768 bytes or 64 sectors
+ * The Stage 1 binary is limited to 65,536 bytes, or 128 sectors
+ * The sum of the stage 1 and stage 0b binaries must be <= 65,536 bytes or 127 sectors
+   (whichever is lesser).
 
 ## UEFI
 
