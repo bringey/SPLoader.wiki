@@ -7,8 +7,7 @@ The boot block is a grouping of sectors on the boot drive that store the loader1
 | LBA offset | Size   | Item         |
 |------------|--------|--------------|
 |     0      |  512   | Boot Header  |
-|     1      |  512   | loader16.bin |
-|     2      | varies | loader.bin   |
+|     1      | varies | loader.bin   |
 
 ## Boot Header
 
